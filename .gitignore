@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Sentry Inbox run output + secrets (never committed)
+runs/
+.env
+STOP
+.sentry-stop
+
+# Demo scratch
+demo/frames/
+demo/*.log
+
+# OS
+.DS_Store
