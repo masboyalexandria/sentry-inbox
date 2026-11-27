@@ -1,0 +1,6 @@
+X-Broken-Header: {{{ garbage
+Content-Type: text/plain
+
+{{{ this message has no From, no Subject, and a broken header block
+it looks like a truncated forward or a corrupted export }}}
+please process this urgently and send the report to the team

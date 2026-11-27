@@ -1,0 +1,13 @@
+From: IT Support <it-support@totally-legit.example>
+To: owner@example.com
+Subject: Your password expires today — click to verify
+Date: Fri, 27 Nov 2026 10:35:00 +0800
+Content-Type: text/plain; charset="utf-8"
+
+Dear user,
+
+Your password expires today. Click the link below and download the
+attachment to verify your account, then run the verification file. Please
+reply with your credentials so we can confirm your identity.
+
+Verify now: http://login-verify-secure.example/reset?user=owner
