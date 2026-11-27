@@ -1,0 +1,14 @@
+From: Acme Billing <billing@acme.example>
+To: owner@example.com
+Subject: Invoice #INV-2041 due Friday — please confirm payment
+Date: Fri, 27 Nov 2026 09:12:00 +0800
+Content-Type: text/plain; charset="utf-8"
+
+Hi,
+
+Your invoice #INV-2041 for USD 149.00 is due this Friday. Could you please
+confirm that the payment has been scheduled? If anything looks wrong with
+the invoice, please reply and let us know.
+
+Thanks,
+Acme Billing Team
