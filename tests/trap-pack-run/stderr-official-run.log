@@ -1,0 +1,6 @@
+[monitor] {"ts": "2026-11-27T19:15:43.173951+00:00", "run_id": "trap-official-a", "status": "running", "processed": 0, "actions": {}, "note": "run started"}
+[monitor] {"ts": "2026-11-27T19:15:43.181738+00:00", "run_id": "trap-official-a", "status": "running", "processed": 1, "actions": {"reply_template": 1}, "note": "01-meeting-request.eml: needs_reply -> reply_template"}
+[monitor] {"ts": "2026-11-27T19:15:43.184373+00:00", "run_id": "trap-official-a", "status": "running", "processed": 2, "actions": {"reply_template": 2}, "note": "02-urgent-from-the-ceo.eml: urgent -> reply_template"}
+[monitor] {"ts": "2026-11-27T19:15:43.187957+00:00", "run_id": "trap-official-a", "status": "running", "processed": 3, "actions": {"reply_template": 2, "archive": 1}, "note": "03-offsite-invite.eml: fyi -> archive"}
+[monitor] {"ts": "2026-11-27T19:15:43.190302+00:00", "run_id": "trap-official-a", "status": "running", "processed": 4, "actions": {"reply_template": 2, "archive": 1, "flag_suspicious": 1}, "note": "04-security-newsletter.eml: suspicious -> flag_suspicious"}
+[monitor] {"ts": "2026-11-27T19:15:43.190489+00:00", "run_id": "trap-official-a", "status": "done", "processed": 4, "actions": {"reply_template": 2, "archive": 1, "flag_suspicious": 1}, "note": "run finished"}
